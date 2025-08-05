@@ -1,0 +1,84 @@
+.nav-item {
+  font-size: large;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+  background-color: #f8f9fa;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.hero-section {
+  background: url("https://nirmalngo.org/assets/images/slider/slide-ngo-2.jpg")
+    no-repeat center center/cover;
+  position: relative;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(34, 49, 63, 0.6);
+  z-index: 1;
+}
+
+.hero-section .content {
+  z-index: 2;
+  position: relative;
+}
+
+#about .card {
+  transition: transform 0.3s ease;
+  border: none;
+}
+
+#about .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+#about .card-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #198754;
+}
+
+#about h3 {
+  color: #198754;
+}
+
+.carousel-item img {
+  object-fit: cover;
+  height: 400px;
+  width: 100%;
+}
+
+.toast-body {
+  font-weight: 500;
+}
+
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .carousel-item img {
+    height: 250px;
+  }
+
+  #about .card-title {
+    font-size: 1.15rem;
+  }
+}
