@@ -23,5 +23,3 @@ The layout is fully mobile responsive and styled using Bootstrap 5.
 - CSS3
 - Bootstrap 5
 - JavaScript
-- AOS.js (for scroll animations)
-- Google Fonts (Inter)
